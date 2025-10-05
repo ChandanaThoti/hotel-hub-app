@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        /* body {
+            margin: 0;
+            padding: 0;
+        }
+        .nav-items {
+            list-style-type: none;
+            margin: 0;
+            background-color: rgb(235, 226, 196);
+            display: flex;
+            align-items: center;
+            padding: 10px;
+        }
+        .nav-items li {
+            display: inline;
+            margin-left: 20px;
+        }
+        .nav-items li a {
+            text-decoration: none;
+            font-family: 'Courier', monospace;
+            font-size: 22px;
+            font-weight: bold;
+            color: rgb(26, 25, 27);
+            opacity: 0.7;
+        }
+        .nav-items li a:hover {
+            color: rgb(126, 126, 195);
+            text-shadow: 2px 2px 4px rgb(169, 171, 182);
+        }
+        #rooms {
+            padding: 5px;
+            border: 1px solid black;
+            height: 25px;
+            width: 30px;
+            text-align: center;
+            font-weight: bold;
+        }
+        #profile {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+        }
+        .profileDetails {
+            margin-left: 20px;
+        } */
+        body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav-items {
+        list-style-type: none;
+        margin: 0;
+        background-color: rgb(235, 226, 196);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        flex-wrap: wrap;
+    }
+
+    .nav-items li {
+        display: inline;
+        margin-left: 20px;
+    }
+
+    .nav-items li a {
+        text-decoration: none;
+        font-family: 'Courier', monospace;
+        font-size: 22px;
+        font-weight: bold;
+        color: rgb(26, 25, 27);
+        opacity: 0.7;
+    }
+
+    .nav-items li a:hover {
+        color: rgb(126, 126, 195);
+        text-shadow: 2px 2px 4px rgb(169, 171, 182);
+    }
+
+    #rooms {
+            padding-left: 5px;
+            border: 1px solid black;
+            height: 25px;
+            width: 27px;
+            background-color: rgb(180, 220, 246);
+            border-radius: 5px;
+            padding: 0;
+        }
+
+    #profile {
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+    }
+
+    .profileDetails {
+        display: flex;
+        align-items: center;
+    }
+
+    #username {
+        margin-left: 10px;
+        font-family: cursive;
+        font-size: 20px;
+    }
+
+    .heading {
+        background-color: #8ba7cb;
+        width: 50%;
+        margin: 20px auto;
+        text-align: center;
+        padding: 10px;
+        border-radius: 25px;
+        font-size: 22px;
+        font-family: cursive;
+        font-weight: bolder;
+        color: rgb(253, 240, 224);
+        text-shadow: 2px 4px 4px rgb(157, 155, 137);
+    }
+
+    .card {
+        width: 90%;
+        max-width: 600px;
+        height: auto;
+        margin: auto;
+        background-color: antiquewhite;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        box-shadow: 2px 3px 3px 2px grey;
+    }
+
+    .card img {
+        height: 300px;
+        width: 100%;
+        max-width: 400px;
+        border-radius: 20px;
+        margin-top: 20px;
+    }
+
+    .numDays {
+        display: flex;
+        flex-direction: row;
+        margin-top: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #days {
+        width: 150px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: rgb(189, 156, 191);
+        border-radius: 10px;
+        padding: 5px;
+    }
+
+    #days button {
+        font-size: 18px;
+        border: none;
+        background: none;
+        cursor: pointer;
+    }
+
+    .roomDet {
+        list-style-type: none;
+        line-height: 30px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .type {
+        font-weight: bolder;
+        font-size: 30px;
+        margin-bottom: 10px;
+        font-family: monospace;
+        list-style-type: none;
+    }
+
+    /* Media Queries for Responsiveness */
+    @media (max-width: 768px) {
+        .nav-items {
+            flex-direction: column;
+            padding: 10px;
+        }
+
+        .nav-items li {
+            margin-left: 0;
+            padding: 5px;
+        }
+
+        #rooms {
+            margin-left: 0;
+        }
+
+        .heading {
+            width: 80%;
+        }
+
+        .card {
+            width: 90%;
+            padding: 10px;
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+        }
+        .numDays {
+            flex-direction: column;
+        }
+        .type {
+            font-size: 24px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .nav-items {
+            flex-direction: column;
+            padding: 5px;
+        }
+
+        .card {
+            width: 100%;
+            padding: 15px;
+        }
+
+        .card img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+        }
+        .numDays {
+            flex-direction: column;
+        }
+
+        .heading {
+            width: 95%;
+        }
+
+        .type {
+            font-size: 22px;
+        }
+    }
+
+
+    </style>
+</head>
+<body>
+    <ul class="nav-items">
+        <span class="profileDetails">
+            <img src="profile.png" id="profile">
+            <a id="username"></a>
+        </span>
+        <span style="margin-left: 55%;"></span>
+        <li><a href="Home.html">Home</a></li>
+        <li><a>Rooms <button id="rooms" onclick="window.location='CheckOut.html'">0</button></a></li>
+    </ul>
+    
+    <div class="card">
+        <img src="102.jpg" id="102">
+        <div style="list-style-type: none; text-align: center;">
+            <li class="type">Standard Room</li>
+            <div  class="roomDet">            
+                <li id="rNo">Room No: 102</li>            
+                <li >Price :₹ <i id="cost">3000</i> per night</li>  
+            </div>      
+            <div >Facilities
+                <button>BreakFast</button>
+            </div>        
+            <div class="numDays"><span style="margin-right: 30px;margin-top: 5px;">No. of Days</span>
+            <span id="days">                
+                <button id="decrement">-</button>
+                <span id="count">1</span>
+                <button id="increment">+</button>
+            </span>
+            <button id="booking" style="margin-left: 30px;">Book Now</button>
+            </div>
+    </div>
+
+    <script>
+       
+        document.addEventListener("DOMContentLoaded", () => {
+    var user = localStorage.getItem("user");
+    if (user) {
+        var parsedUser = JSON.parse(localStorage.getItem(user)); 
+        if (parsedUser && parsedUser.userName) {
+            document.getElementById("username").innerHTML = `Hey ${parsedUser.userName}`;
+        }
+        let userRooms = JSON.parse(localStorage.getItem(parsedUser.userName)) || [];
+        let rNo = document.getElementById("rNo").textContent.split(": ")[1];
+        let cost = parseInt(document.getElementById('cost').innerText);
+        let imgSrc = document.getElementById('102').src;
+        let roomsCount = userRooms.length; 
+        let count = 1;
+        document.getElementById("rooms").innerHTML = roomsCount;
+        let existingBooking = userRooms.find(room => room.rNo === rNo);
+        if (existingBooking) {
+            count = existingBooking.count;
+            document.getElementById("booking").disabled = true;
+            document.getElementById("booking").innerText = "Booked";
+        }
+        document.getElementById("count").innerHTML = count;
+        document.getElementById("decrement").addEventListener("click", () => {
+            if (count > 1) {
+                count--;
+                updateCount();
+            }
+        });
+        document.getElementById("increment").addEventListener("click", () => {
+            count++;
+            updateCount();
+        });
+        function updateCount() {
+            document.getElementById("count").innerHTML = count;
+        }
+        let booking = document.getElementById("booking");
+        booking.addEventListener("click", () => {
+            if (!existingBooking) {
+                const eachRoom = {
+                    userName: parsedUser.userName,
+                    rNo: rNo,
+                    cost: cost,
+                    count: count,
+                    totalCost: cost * count,
+                    imgSrc: imgSrc
+                };
+                userRooms.push(eachRoom);
+                localStorage.setItem(parsedUser.userName, JSON.stringify(userRooms));
+                updateRoomsCount();
+                alert("Booking details saved!");
+                booking.disabled = true;
+                booking.innerText = "Booked";
+            }
+        });
+        function updateRoomsCount() {
+            document.getElementById("rooms").innerHTML = userRooms.length;
+        }
+    }
+});
+    </script>
+</body>
+</html>

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<style>
+    /* body{
+        top: 0;
+        margin: 0;
+    }
+    .nav-items {
+  list-style-type: none;
+  margin:0;
+  background-color: rgb(235, 226, 196);
+  top: 0;
+  padding: 6px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  
+}
+#margin-list{
+    margin-left: 45%;
+}
+.nav-items li {
+  display: inline;
+  padding-left: 50px;
+}
+.nav-items li a{
+    text-decoration: none;
+    font-family:'Courier', monospace;
+    font-size: 22px;
+    font-weight:bolder;
+    letter-spacing: 1px;
+    color: rgb(26, 25, 27);
+    opacity: 0.7;
+}
+.nav-items li a:hover{
+    color: rgb(126, 126, 195);
+    text-shadow:2px 2px 4px rgb(169, 171, 182);    
+}
+#rooms{
+    padding-left: 5px;
+    border: 1px solod black;
+    height: 20px;
+    width: 27px;
+    background-color: rgb(180, 220, 246);
+    border-radius: 5px;
+    padding: 0;
+}
+#profile{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%; 
+}
+.profileDetails{
+    margin-left: 20px;
+
+}
+#username{
+    margin-top: 20px;
+    font-family: cursive;
+    font-size: 20px;
+
+}
+.card_tiles{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+.card{
+    width: 40%;
+    min-width: fit-content;
+    margin-left: 40px;
+    margin-top: 30px;
+    background-color: antiquewhite;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    font-family: monospace;
+    height: fit-content;
+    padding: 15px;
+
+}
+.card img{
+    max-height: 300px;
+    max-width: 300px;
+    border-radius: 20px;
+    align-self: center;
+}
+.double{
+    display: flex;
+    flex-direction: row;
+    margin-left: 10%;
+}
+.roomdetails{
+    line-height: 23px;
+    font-size:15px ;
+}
+.roomdetails li:first-child{
+    font-weight: bolder;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+
+.card button{
+    border-radius: 15px;
+    background-color: blueviolet;
+    height:35px;
+    width: 60px;
+    padding: 5px;
+    margin-left: 30px;
+    margin-top: 20px;
+    color: rgb(255, 247, 236);
+
+} */
+body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Courier', monospace;
+    }
+
+    .nav-items {
+        list-style-type: none;
+        margin: 0;
+        background-color: rgb(235, 226, 196);
+        padding: 6px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+    }
+
+    .nav-items li {
+        display: inline;
+        padding-left: 50px;
+    }
+
+    .nav-items li a {
+        text-decoration: none;
+        font-size: 22px;
+        font-weight: bolder;
+        letter-spacing: 1px;
+        color: rgb(26, 25, 27);
+        opacity: 0.7;
+    }
+
+    .nav-items li a:hover {
+        color: rgb(126, 126, 195);
+        text-shadow: 2px 2px 4px rgb(169, 171, 182);
+    }
+
+    #margin-list {
+        margin-left: auto;
+    }
+
+    #rooms {
+            padding-left: 5px;
+            border: 1px solid black;
+            height: 25px;
+            width: 27px;
+            background-color: rgb(180, 220, 246);
+            border-radius: 5px;
+            padding: 0;
+        }
+    #profile {
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+    }
+
+    .profileDetails {
+        margin-left: 20px;
+        display: flex;
+        align-items: center;
+    }
+
+    #username {
+        margin-top: 20px;
+        font-family: cursive;
+        font-size: 20px;
+    }
+
+    .card_tiles {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .double {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .card {
+        width: 40%;
+        min-width: 280px;
+        margin-top: 30px;
+        background-color: antiquewhite;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        font-family: monospace;
+        height: fit-content;
+        padding: 15px;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .card img {
+        max-height: 300px;
+        max-width: 700px;
+        border-radius: 20px;
+        align-self: center;
+    }
+
+    .roomdetails {
+        line-height: 23px;
+        font-size: 15px;
+        list-style-type: none;
+    }
+
+    .roomdetails li:first-child {
+        font-weight: bolder;
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .card button {
+        border-radius: 15px;
+        background-color: blueviolet;
+        height: 35px;
+        width: 60px;
+        padding: 5px;
+        margin-left: 30px;
+        margin-top: 20px;
+        color: rgb(255, 247, 236);
+    }
+    @media (max-width: 768px) {
+        .nav-items {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .nav-items li {
+            padding-left: 20px;
+        }
+
+        .card_tiles {
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .double {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card {
+            margin-left: 0;
+            margin-top: 20px;
+        }
+
+        .card img {
+            max-width: 100%;
+            max-height: 250px;
+            
+        }
+    }
+    @media (max-width: 480px) {
+        .nav-items {
+            padding: 10px;
+        }
+
+        .card {
+            margin-left: 0;
+            margin-top: 20px;
+        }
+
+        .card img {
+            max-height: 200px;
+        }
+
+        .roomdetails {
+            font-size: 14px;
+        }
+    }
+</style>
+<body>
+        <ul class="nav-items">
+            <span class="profileDetails"><img src="profile.png" id="profile">
+            <i id="username"></i> </span>                     
+            <span id="margin-list">            
+            <li><a href="#home">Home</a></li>
+            <li><a>Rooms <button id="rooms" onclick="window.location='CheckOut.html'">0</button></a></li>
+            <li><button onclick="logOut()">LogOut</button></li>
+            
+           </span>
+        </ul> 
+        <div class="card_tiles">
+            <div class="double">
+                <div class="card">
+                    <img src="100.jpg">
+                    <div style="
+                        list-style-type: none;
+                        margin: auto;">
+                        <span class="roomdetails">
+                            <li>Deluxe Room</li>                            
+                            <li>Room No: 100</li>                            
+                            <li>₹ 7000 per night</li>
+                            <li>Gym Breakfast</li>  
+                        </span>                        
+                        <li><button onclick="window.location='R101.html'">Visit</button></li>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="101.jpg">
+                    <div style="
+                        list-style-type: none;
+                        margin: auto;">
+                        <span class="roomdetails">
+                        <li>Family Room</li>
+                        <li>Room No: 101</li>                        
+                        <li>₹ 6000 per night</li>
+                        <li> Breakfast</li> 
+                        </span>
+                        <li><button onclick="window.location='R102.html'">Visit</button></li>
+                    </div>
+                </div>
+            </div>
+            <div class="double">
+                <div class="card">
+                    <img src="102.jpg">
+                    <div style="
+                        list-style-type: none;
+                        margin: auto;" >
+                        <span class="roomdetails">
+                        <li>Standard Room</li>
+                        <li>Room No: 102</li>                        
+                        <li>₹ 3000 per night</li>
+                        <li> Breakfast</li> 
+                        </span>
+                        <li><button onclick="window.location='R103.html'">Visit</button></li>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="103.jpg">
+                    <div style="
+                        list-style-type: none;
+                        margin: auto;" >
+                        <span class="roomdetails">
+                        <li>Double Bed Room</li>
+                        <li>Room No: 103</li>                        
+                        <li>₹ 5000 per night</li>
+                        <li>Breakfast</li> 
+                        </span>
+                        <li><button onclick="window.location='R104.html'">Visit</button></li>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    <script>
+        
+    document.addEventListener("DOMContentLoaded", () => {
+        var user = localStorage.getItem("user");
+        if (user) {
+            var parsedUser=JSON.parse(localStorage.getItem(user))
+            if(parsedUser && parsedUser.email){
+            document.getElementById("username").innerHTML = `Hey ${parsedUser.userName}`;
+        var userRooms = JSON.parse(localStorage.getItem(parsedUser.userName)) || [];
+        var roomsCount = userRooms.length; 
+        document.getElementById("rooms").innerHTML = roomsCount;
+        }}
+    });
+    function logOut(){
+        localStorage.removeItem('user')
+        window.location="Login.html"
+    }
+    </script>
+</body>
+</html>
